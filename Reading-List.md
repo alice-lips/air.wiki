@@ -11,10 +11,10 @@ Mainly on language acquisition (for AI research)
 - Meylan et al. (2017) [The Emergence of an Abstract Grammatical Category in Children’s EarlySpeech](http://langcog.stanford.edu/papers_new/meylan-inpress-psychsci.pdf)
 - Monaghan (2016) [Degeneracy results in canalisation of language structure: A computational model of word learning](https://mindmodeling.org/cogsci2016/papers/0299/paper0299.pdf)
 
-books
+Books
 
 - Tomasello (2010) [Origins of Human Communication (Jean Nicod Lectures)](https://www.amazon.com/dp/0262515202)
-- Tomasello (2003) [Constructing a Language: A Usage-Based Theory of Kanguage Acquisition](https://www.amazon.com/dp/0674017641)
+- Tomasello (2003) [Constructing a Language: A Usage-Based Theory of Language Acquisition](https://www.amazon.com/dp/0674017641)
 - Taylor (2012) [The Mental Corpus: How Language Is Represented in the Mind](https://www.amazon.com/dp/0199290806)
 - Langacker (2008) [Cognitive Grammar: A Basic Introduction](https://www.amazon.com/dp/0195331966)
 
