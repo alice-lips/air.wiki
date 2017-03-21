@@ -17,10 +17,12 @@ Books
 - Tomasello (2003) [Constructing a Language: A Usage-Based Theory of Language Acquisition](https://www.amazon.com/dp/0674017641)
 - Taylor (2012) [The Mental Corpus: How Language Is Represented in the Mind](https://www.amazon.com/dp/0199290806)
 - Langacker (2008) [Cognitive Grammar: A Basic Introduction](https://www.amazon.com/dp/0195331966)
+- Papineau (2006) [The Roots of Reason: Philosophical Essays on Rationality, Evolution, And Probability](https://www.amazon.com/dp/0199288712)
 
 
 ## Machine learning etc.
 
 - Foerster et al. (1605.06676) [Learning to Communicate with Deep Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1605.06676)
+- Kulkarni et al. (1604.06057) [Hierarchical Deep Reinforcement Learning: Integrating Temporal Abstraction and Intrinsic Motivation](https://arxiv.org/abs/1604.06057)
 - Lazaridou et al. (1612.07182) [Multi-Agent Cooperation and the Emergence of (Natural) Language](https://arxiv.org/abs/1612.07182)
 - Mordatch and Abbeel (1703.04908) [Emergence of Grounded Compositional Language in Multi-Agent Populations](https://arxiv.org/abs/1703.04908)
