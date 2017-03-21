@@ -1,4 +1,3 @@
-# Reading List
 Mainly on language acquisition (for AI research)
 
 ## Linguistics / Psychology
