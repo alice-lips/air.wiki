@@ -25,6 +25,7 @@
   - Evolution / development of architecture
   - Curriculum learning
   - Emergence??
+  - Learning and memory that do not need *many iterations* or *times*
 - Memory architecture
   - Relation between inference steps and memory
   - Explicit / Implicit memory
