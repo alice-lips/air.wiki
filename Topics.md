@@ -26,6 +26,7 @@
   - Curriculum learning
   - Emergence??
   - Learning and memory that do not need *many iterations* or *times*
+- Speech acts
 - Memory architecture
   - Relation between inference steps and memory
   - Explicit / Implicit memory
