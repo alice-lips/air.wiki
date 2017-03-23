@@ -26,3 +26,10 @@ Books
 - Kulkarni et al. (1604.06057) [Hierarchical Deep Reinforcement Learning: Integrating Temporal Abstraction and Intrinsic Motivation](https://arxiv.org/abs/1604.06057)
 - Lazaridou et al. (1612.07182) [Multi-Agent Cooperation and the Emergence of (Natural) Language](https://arxiv.org/abs/1612.07182)
 - Mordatch and Abbeel (1703.04908) [Emergence of Grounded Compositional Language in Multi-Agent Populations](https://arxiv.org/abs/1703.04908)
+- Mikolov et al. (1511.08130) [A Roadmap towards Machine Intelligence](https://arxiv.org/abs/1511.08130) [[github:facebookresearch/CommAI-env](https://github.com/facebookresearch/CommAI-env)]
+
+
+## Misc
+
+- [Machine Intelligence Workshop @ NIPS 2016](https://mainatnips.github.io/)
+- [Reasoning, Attention, Memory (RAM) NIPS Workshop 2015](http://www.thespermwhale.com/jaseweston/ram/)
