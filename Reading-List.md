@@ -28,6 +28,9 @@ Books
 - Mordatch and Abbeel (1703.04908) [Emergence of Grounded Compositional Language in Multi-Agent Populations](https://arxiv.org/abs/1703.04908)
 - Mikolov et al. (1511.08130) [A Roadmap towards Machine Intelligence](https://arxiv.org/abs/1511.08130)
   - [github:facebookresearch/CommAI-env](https://github.com/facebookresearch/CommAI-env)
+- Abbeel and Schulman (NIPS 2016 workshop) [Deep Reinforcement Learning Through Policy Optimization](https://nips.cc/Conferences/2016/Schedule?showEvent=6198)
+  - [slide (44MB)](https://media.nips.cc/Conferences/2016/Slides/6198-Slides.pdf)
+- Li (1701.07274) [Deep Reinforcement Learning: An Overview](https://arxiv.org/abs/1701.07274)
 
 
 ## Misc
