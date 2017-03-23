@@ -16,8 +16,15 @@ Books
 - Tomasello (2010) [Origins of Human Communication (Jean Nicod Lectures)](https://www.amazon.com/dp/0262515202)
 - Tomasello (2003) [Constructing a Language: A Usage-Based Theory of Language Acquisition](https://www.amazon.com/dp/0674017641)
 - Taylor (2012) [The Mental Corpus: How Language Is Represented in the Mind](https://www.amazon.com/dp/0199290806)
+  - Mental corpus: language as represented in the brain is analogous to a collection of texts, and knowledge of a language consists in knowledge of the kinds of facts that are recorded in a corpus (p3)
+  - Our knowledge of a language is in large part constituted by (mostly implicit) memories of past linguistic experiences. [...] Learning a language consists in building up this memory store and our performance on a linguistic task is a function of our accumulated memories. (p2)
+  - There are three ways in which the mental corpus differs from a conventional corpus. (p3)
+      - Content: the mental corpus is vastly more rich than any available text collection, in that each element is indexed for its contextual features, e.g., the characteristics of the speaker, features of the situation in which the utterance is encountered, and the presumed semantic intent of the speaker.
+      - Format: each element is linked up with countless other elements, on the basis of their similarity.
+      - Temporal dynamics: the mental corpus is constantly being updated with new linguistic experiences.
 - Langacker (2008) [Cognitive Grammar: A Basic Introduction](https://www.amazon.com/dp/0195331966)
 - Papineau (2006) [The Roots of Reason: Philosophical Essays on Rationality, Evolution, And Probability](https://www.amazon.com/dp/0199288712)
+
 
 
 ## Machine learning etc.
