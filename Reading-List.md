@@ -30,8 +30,6 @@ Books
 - Langacker (2008) [Cognitive Grammar: A Basic Introduction](https://www.amazon.com/dp/0195331966)
 - Papineau (2006) [The Roots of Reason: Philosophical Essays on Rationality, Evolution, And Probability](https://www.amazon.com/dp/0199288712)
 
-
-
 ## Machine learning etc.
 
 - Foerster et al. (1605.06676) [Learning to Communicate with Deep Multi-Agent Reinforcement Learning](https://arxiv.org/abs/1605.06676)
@@ -44,6 +42,11 @@ Books
   - [slide (44MB)](https://media.nips.cc/Conferences/2016/Slides/6198-Slides.pdf)
 - Li (1701.07274) [Deep Reinforcement Learning: An Overview](https://arxiv.org/abs/1701.07274)
 
+### Computer Vision
+
+- Dai, Qi et al. (1703.06211) [Deformable Convolutional Networks](https://arxiv.org/abs/1703.06211)
+    - [Notes on “Deformable Convolutional Networks” – Medium](https://medium.com/@phelixlau/notes-on-deformable-convolutional-networks-baaabbc11cf3#.o1nd2nv1t)
+- Adobe, Cornell Univ (1703.07511) [Deep Photo Style Transfer](https://arxiv.org/abs/1703.07511)
 
 ## Misc
 
