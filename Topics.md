@@ -33,4 +33,10 @@
     - Taylor (2012)
   - Regularization / Conceptualization
 - Sensory system
-
+- Grounded language
+  - [EMNLP2016 workshop: Uphill Battles in Language Processing](http://www.coli.uni-saarland.de/~mroth/UphillBattles/)
+  - *Domain-specific* grounded languge is useless
+  - Capable representations are needed for the human-robot communitation in a shared physical world
+  - Robots must have commonsense knowledge which we can generate *at scale*
+  - The specific requirements of human collaborative planning provide a distinctively semantic precursor for recursive aspects distinguishing human language from animal communication
+    

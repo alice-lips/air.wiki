@@ -3,6 +3,11 @@ Mainly on language acquisition (for AI research)
 ## Linguistics / Psychology
 
 - Ambridge and Blything (2015) [A connectionist model of the retreat from verb argument structure overgeneralization](https://www.cambridge.org/core/journals/journal-of-child-language/article/div-classtitlea-connectionist-model-of-the-retreat-from-verb-argument-structure-overgeneralizationa-hreffns01-ref-typefnadiv/0C5880E0C5D9E3EC968E6A2F34667BAB)
+  - Table 1: Possible and attested verb argument structure overgeneralization errors
+  1. Transitive causative alternation (intransitive / transitive): *The man laughed* vs. **The clown laughed the man*
+  1. Dative alternation (prepositional-object dative / double-object): *The boy dragged the box to the girl* vs. **The boy dragged the girl the box*
+  1. Locative alternation (contents locative / container locative): *The boy poured water into the cup* vs. **The boy poured the coup with water*
+
 - Barak et al. (2014) [Learning Verb Classes in an Incremental Model](http://www.aclweb.org/anthology/W14-2005)
   - Present an incremental Bayesian model that simultaneously and incrementally learns argument structure constructions and verb classes given naturalistic language input.
 - Barak et al. (2016) [Comparing Computational Cognitive Models of Generalization in a Language Acquisition Task](https://aclweb.org/anthology/D/D16/D16-1010.pdf)
