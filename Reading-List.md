@@ -46,7 +46,13 @@ Books
 
 - Microsoft Research Asia (1703.06211) [Deformable Convolutional Networks](https://arxiv.org/abs/1703.06211)
     - [Notes on “Deformable Convolutional Networks” – Medium](https://medium.com/@phelixlau/notes-on-deformable-convolutional-networks-baaabbc11cf3#.o1nd2nv1t)
-- Adobe and Cornell Univ (1703.07511) [Deep Photo Style Transfer](https://arxiv.org/abs/1703.07511)
+
+### Generative Models
+
+- [[1606.05908] Tutorial on Variational Autoencoders](https://arxiv.org/abs/1606.05908)
+- [[1704.02304] Adversarial Generator-Encoder Networks](https://arxiv.org/abs/1704.02304)
+    - implementation: [DmitryUlyanov/AGE](https://github.com/DmitryUlyanov/AGE)
+- Pratical tips: [How to Train a GAN? Tips and tricks to make GANs work](https://github.com/soumith/ganhacks)
 
 ## Misc
 
