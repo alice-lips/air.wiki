@@ -42,10 +42,9 @@ Books
   - [slide (44MB)](https://media.nips.cc/Conferences/2016/Slides/6198-Slides.pdf)
 - Li (1701.07274) [Deep Reinforcement Learning: An Overview](https://arxiv.org/abs/1701.07274)
 
-### Computer Vision
+### Agent Model
 
-- Microsoft Research Asia (1703.06211) [Deformable Convolutional Networks](https://arxiv.org/abs/1703.06211)
-    - [Notes on “Deformable Convolutional Networks” – Medium](https://medium.com/@phelixlau/notes-on-deformable-convolutional-networks-baaabbc11cf3#.o1nd2nv1t)
+- [[1706.06383] Programmable Agents](https://arxiv.org/abs/1706.06383)
 
 ### Generative Models
 
